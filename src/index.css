@@ -1,1 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --color-background: #282828;
+  --color-foreground: #ebdbb2;
+  --color-muted: #bdae93;
+}
+
+@font-face {
+  font-family: "Nokia";
+  src: url("fonts/nokiafc22.ttf");
+}
+
+body {
+  font-family: "Nokia";
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
