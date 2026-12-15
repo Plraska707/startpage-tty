@@ -1,11 +1,28 @@
+import { useEffect, useState } from "react";
+
 export default function DayAndTime() {
+  const [time, setTime] = useState(() => new Date());
+
+  useEffect(() => {
+    const timerId = setInterval(() => {
+      setTime(new Date());
+    }, 1000);
+
+    return () => clearInterval(timerId);
+  }, []);
+
   return (
-    <div className="flex flex-col">
-      <div className="flex flex-row items-end justify-center">
-        <div className="text-7xl">00:20</div>
-        <div className="text-5xl text-muted">AM</div>
+    <div className="flex items-center flex-col">
+      <div className="text-8xl font-['Fraunces'] font-bold">
+        {time.toLocaleTimeString("en-GB", {
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        })}
       </div>
-      <div className="text-2xl">Saturday, 40 December 2226</div>
+      <div className="text-2xl font-['Fraunces']">
+        {time.toLocaleDateString("en-IN", { dateStyle: "full" })}
+      </div>
     </div>
   );
 }
