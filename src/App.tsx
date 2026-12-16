@@ -1,5 +1,7 @@
 import Art from "./assets/art.jpg";
+import CollectionComponent from "./components/CollectionComponent";
 import DayAndTime from "./components/DayAndTime";
+import Data from "./data.json";
 
 function App() {
   return (
@@ -13,31 +15,9 @@ function App() {
           />
           <div className="flex flex-col h-full items-center gap-8 justify-center">
             <DayAndTime />
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-8 sm:gap-16">
-              <div className="flex flex-col">
-                <div className="text-xl text-fg-red font-bold">Programming</div>
-                <a
-                  href="https://claude.ai"
-                  className="text-xl text-muted hover:text-foreground hover:font-bold transition-colors"
-                >
-                  Claude
-                </a>
-                <div className="text-xl text-muted">StackOverflow</div>
-                <div className="text-xl text-muted">Slack</div>
-              </div>
-              <div className="flex flex-col">
-                <div className="text-xl text-fg-red font-bold">Programming</div>
-                <div className="text-xl text-muted">Claude</div>
-                <div className="text-xl text-muted">StackOverflow</div>
-                <div className="text-xl text-muted">Slack</div>
-              </div>
-              <div className="flex flex-col">
-                <div className="text-xl text-fg-red font-bold">Programming</div>
-                <div className="text-xl text-muted">Claude</div>
-                <div className="text-xl text-muted">StackOverflow</div>
-                <div className="text-xl text-muted">Slack</div>
-              </div>
-            </div>
+            {Data.collections.map((collection) => (
+              <CollectionComponent collection={collection} />
+            ))}
           </div>
         </div>
       </div>

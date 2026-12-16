@@ -1,0 +1,17 @@
+{
+  "collections": [
+    {
+      "name": "AI",
+      "links": [
+        {
+          "name": "Claude",
+          "link": "https://claude.ai"
+        },
+        {
+          "name": "ChatGPT",
+          "link": "https://chat.comm"
+        }
+      ]
+    }
+  ]
+}
