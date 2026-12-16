@@ -1,7 +1,24 @@
 {
   "collections": [
     {
-      "name": "AI",
+      "name": "Social",
+      "links": [
+        { "name": "Instagram", "link": "https://instagram.com" },
+        { "name": "Reddit", "link": "https://reddit.com" },
+        { "name": "Twitter", "link": "https://twitter.com" }
+      ]
+    },
+    {
+      "name": "Work",
+      "links": [
+        { "name": "GitHub", "link": "https://github.com" },
+        { "name": "Hackatime", "link": "https://hackatime.hacklub.com" },
+        { "name": "HCB", "link": "https://hcb.hackclub.com" },
+        { "name": "HC Auth", "link": "https://auth.hackclub.com" }
+      ]
+    },
+    {
+      "name": "Chatbots",
       "links": [
         {
           "name": "Claude",
@@ -9,8 +26,24 @@
         },
         {
           "name": "ChatGPT",
-          "link": "https://chat.comm"
+          "link": "https://chat.com"
+        },
+        {
+          "name": "Gemini",
+          "link": "https://gemini.google.com"
+        },
+        {
+          "name": "DeepSeek",
+          "link": "https://chat.deepseek.com"
         }
+      ]
+    },
+    {
+      "name": "Videos",
+      "links": [
+        { "name": "YouTube", "link": "https://youtube.com" },
+        { "name": "Twitch", "link": "https://twitch.tv" },
+        { "name": "FMHY", "link": "https://fmhy.net" }
       ]
     }
   ]

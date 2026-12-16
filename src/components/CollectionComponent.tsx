@@ -6,7 +6,7 @@ export default function CollectionComponent({
   collection: Collection;
 }) {
   return (
-    <div className="flex flex-col">
+    <div className="flex md:items-start items-center flex-col">
       <div className="text-xl text-fg-red font-bold">{collection.name}</div>
       {collection.links.map((link) => (
         <a
