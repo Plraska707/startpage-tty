@@ -1,5 +1,6 @@
 {
   "twelveHourClock": false,
+  "showSeconds": false,
   "collections": [
     {
       "name": "Social",

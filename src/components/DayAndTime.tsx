@@ -2,8 +2,10 @@ import { useEffect, useState } from "react";
 
 export default function DayAndTime({
   twelveHourClock,
+  showSeconds,
 }: {
   twelveHourClock: boolean;
+  showSeconds: boolean;
 }) {
   const [time, setTime] = useState(() => new Date());
 
@@ -21,6 +23,7 @@ export default function DayAndTime({
         {time.toLocaleTimeString("en-GB", {
           hour: "2-digit",
           minute: "2-digit",
+          second: showSeconds ? "2-digit" : undefined,
           hour12: twelveHourClock,
         })}
       </div>
