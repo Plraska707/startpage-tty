@@ -10,13 +10,8 @@
   --color-fg-red: #fb4934;
 }
 
-@font-face {
-  font-family: "Nokia";
-  src: url("fonts/nokiafc22.ttf");
-}
-
 body {
-  font-family: "DM Sans", sans-serif;
+  font-family: "JetBrains Mono", monospace;
   background-color: var(--color-background);
   color: var(--color-foreground);
 }
