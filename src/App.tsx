@@ -14,7 +14,7 @@ function App() {
             alt=""
           />
           <div className="flex flex-col h-full items-center gap-8 justify-center">
-            <DayAndTime />
+            <DayAndTime twelveHourClock={Data.twelveHourClock} />
             <div className="flex flex-col gap-8 md:gap-12 md:flex-row">
               {Data.collections.map((collection) => (
                 <CollectionComponent collection={collection} />

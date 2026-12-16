@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 
-export default function DayAndTime() {
+export default function DayAndTime({
+  twelveHourClock,
+}: {
+  twelveHourClock: boolean;
+}) {
   const [time, setTime] = useState(() => new Date());
 
   useEffect(() => {
@@ -17,7 +21,7 @@ export default function DayAndTime() {
         {time.toLocaleTimeString("en-GB", {
           hour: "2-digit",
           minute: "2-digit",
-          hour12: false,
+          hour12: twelveHourClock,
         })}
       </div>
       <div className="text-2xl font-['Fraunces']">
