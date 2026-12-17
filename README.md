@@ -28,7 +28,7 @@ Originally going to be a terminal-inspired startpage, now just something that su
 
 Use an Add-on/or Extension.
 
-- On Firefox: [Custom New Tab Page](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tab-page/)
+- On Firefox: [Custom New Tab URL](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tab-url/)
 - On Chromium Browsers (Google Chrome, Brave, Edge etc): [Custom New Tab URL](https://chromewebstore.google.com/detail/custom-new-tab-url/mmjbdbjnoablegbkcklggeknkfcjkjia)
 
 ## Customization
