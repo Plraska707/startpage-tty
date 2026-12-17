@@ -1,6 +1,7 @@
 {
   "twelveHourClock": false,
   "showSeconds": false,
+  "theme": "gruvbox-light",
   "collections": [
     {
       "name": "Social",

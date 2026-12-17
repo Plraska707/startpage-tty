@@ -1,0 +1,7 @@
+[
+  {
+    "name": "gruvbox-dark",
+    "colors": ["#282828", "#ebdbb2", "#bdae93", "#fb4934"]
+  },
+  { "name": "gruvbox-light", "colors": ["#fbf1c7", "#3c3836", "#665c54"] }
+]
