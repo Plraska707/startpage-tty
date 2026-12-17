@@ -1,7 +1,7 @@
 import Art from "./assets/art.jpg";
 import CollectionComponent from "./components/CollectionComponent";
 import DayAndTime from "./components/DayAndTime";
-import Data from "./data.json";
+import Data from "./data/data.json";
 
 function App() {
   return (
