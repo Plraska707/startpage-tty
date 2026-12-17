@@ -1,3 +1,3 @@
 # Startpage TTY
 
-TTY inspired startpage
+Was originally going to be a terminal-inspired startpage, now just something that suits my needs.

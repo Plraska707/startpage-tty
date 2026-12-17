@@ -3,5 +3,29 @@
     "name": "gruvbox-dark",
     "colors": ["#282828", "#ebdbb2", "#bdae93", "#fb4934"]
   },
-  { "name": "gruvbox-light", "colors": ["#fbf1c7", "#3c3836", "#665c54"] }
+  { "name": "gruvbox-light", "colors": ["#fbf1c7", "#3c3836", "#665c54"] },
+  {
+    "name": "catppuccin-latte",
+    "colors": ["#eff1f5", "#4c4f69", "#6c6f85", "#d20f39"]
+  },
+  {
+    "name": "catppuccin-frappe",
+    "colors": ["#303446", "#c6d0f5", "#a5adce", "#e78284"]
+  },
+  {
+    "name": "catppuccin-macchiato",
+    "colors": ["#24273a", "#cad3f5", "#a5adcb", "#ed8796"]
+  },
+  {
+    "name": "catppuccin-mocha",
+    "colors": ["#1e1e2e", "#cdd6f4", "#a6adc8", "#f38ba8"]
+  },
+  {
+    "name": "nord-dark",
+    "colors": ["#2e3440", "#88c0d0", "#5e81ac", "#bf616a"]
+  },
+  {
+    "name": "nord-light",
+    "colors": ["#88c0d0", "#3b4252", "#5e81ac", "#bf616a"]
+  }
 ]
