@@ -4,6 +4,33 @@ Originally going to be a terminal-inspired startpage, now just something that su
 
 ![Preview](public/preview.png)
 
+## Features
+
+- Customization with a JSON file
+- Many Themes!
+- Clock can be 24 or 12 hour
+- Fully Responsive (works on mobile)
+- Simple Codebase
+
+## Usage
+
+### As Home Page
+
+1. Fork this repo
+2. Enable Github Pages `Settings -> Pages -> Select "GitHub Actions" as source`
+3. Set it as Home Page:
+   - Click on Menu and Settings
+   - Go to "Home and startup"
+   - Under "New Windows", select Custom URLs
+   - Add the URL from your GitHub Pages website
+
+### As New Tab
+
+Use an Add-on/or Extension.
+
+- On Firefox: [Custom New Tab Page](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tab-page/)
+- On Chromium Browsers (Google Chrome, Brave, Edge etc): [Custom New Tab URL](https://chromewebstore.google.com/detail/custom-new-tab-url/mmjbdbjnoablegbkcklggeknkfcjkjia)
+
 ## Customization
 
 All customization is done through the `src/data/data.json` file.
