@@ -108,3 +108,7 @@ This will set up a local development server on `http://localhost:5173`.
 ### Tech Stack
 
 This project was made with React, Tailwind, Vite and Bun.
+
+## AI Usage
+
+No AI was used in the creation of this project.
