@@ -27,7 +27,7 @@
     {
       "name": "Videos",
       "links": [
-        { "name": "Jellyfin", "link": "http://localohost:8096" },
+        { "name": "Jellyfin", "link": "http://localhost:8096" },
         { "name": "YouTube", "link": "https://youtube.com" },
         { "name": "Twitch", "link": "https://twitch.tv" }
       ]
