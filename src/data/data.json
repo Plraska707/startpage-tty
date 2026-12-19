@@ -18,7 +18,8 @@
         { "name": "UnblockIt", "link": "https://unblocked.lol/" },
         { "name": "RARBG", "link": "https://rarbg.torrentbay.st/" },
         { "name": "YTS", "link": "https://yts.torrentbay.st/" },
-        { "name": "Z-Library", "link": "https://z-lib.sk/" }
+        { "name": "Z-Library", "link": "https://z-lib.sk/" },
+        { "name": "FMHY", "link": "https://fmhy.net" }
       ]
     },
     {
@@ -26,8 +27,7 @@
       "links": [
         { "name": "Jellyfin", "link": "http://localohost:8096" },
         { "name": "YouTube", "link": "https://youtube.com" },
-        { "name": "Twitch", "link": "https://twitch.tv" },
-        { "name": "FMHY", "link": "https://fmhy.net" }
+        { "name": "Twitch", "link": "https://twitch.tv" }
       ]
     }
   ]
