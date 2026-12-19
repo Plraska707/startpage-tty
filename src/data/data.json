@@ -6,10 +6,10 @@
     {
       "name": "Social",
       "links": [
-        { "name": "Instagram", "link": "https://instagram.com" },
-        { "name": "Reddit", "link": "https://reddit.com" },
-        { "name": "Bluesky", "link": "https://bsky.app" },
-        { "name": "Twitter", "link": "https://twitter.com" }
+        { "name": "Gmail", "link": "https://gmail.com" },
+        { "name": "Maps", "link": "https://www.google.it/maps" },
+        { "name": "GitHub", "link": "https://github.com/Plraska707" },
+        { "name": "Discord", "link": "https://discord.com/channels/@me" }
       ]
     },
     {
