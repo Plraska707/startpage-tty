@@ -1,7 +1,7 @@
 {
   "twelveHourClock": false,
   "showSeconds": false,
-  "theme": "gruvbox-dark",
+  "theme": "catppuccin-latte",
   "collections": [
     {
       "name": "Social",
