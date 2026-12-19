@@ -4,7 +4,7 @@
   "theme": "catppuccin-mocha",
   "collections": [
     {
-      "name": "Social",
+      "name": "Personal",
       "links": [
         { "name": "Gmail", "link": "https://gmail.com" },
         { "name": "Maps", "link": "https://www.google.it/maps" },
@@ -13,41 +13,21 @@
       ]
     },
     {
-      "name": "Work",
+      "name": "Piracy",
       "links": [
-        { "name": "GitHub", "link": "https://github.com" },
-        { "name": "Hackatime", "link": "https://hackatime.hackclub.com" },
-        { "name": "HCB", "link": "https://hcb.hackclub.com" },
-        { "name": "HC Auth", "link": "https://auth.hackclub.com" }
+        { "name": "UnblockIt", "link": "https://unblocked.lol/" },
+        { "name": "RARBG", "link": "https://rarbg.torrentbay.st/" },
+        { "name": "YTS", "link": "https://yts.torrentbay.st/" },
+        { "name": "Z-Library", "link": "https://z-lib.sk/" }
       ]
     },
     {
       "name": "Videos",
       "links": [
+        { "name": "Jellyfin", "link": "http://localohost:8096" },
         { "name": "YouTube", "link": "https://youtube.com" },
         { "name": "Twitch", "link": "https://twitch.tv" },
         { "name": "FMHY", "link": "https://fmhy.net" }
-      ]
-    },
-    {
-      "name": "Chatbots",
-      "links": [
-        {
-          "name": "Claude",
-          "link": "https://claude.ai"
-        },
-        {
-          "name": "ChatGPT",
-          "link": "https://chat.com"
-        },
-        {
-          "name": "Gemini",
-          "link": "https://gemini.google.com"
-        },
-        {
-          "name": "DeepSeek",
-          "link": "https://chat.deepseek.com"
-        }
       ]
     }
   ]
