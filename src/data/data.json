@@ -1,7 +1,7 @@
 {
   "twelveHourClock": false,
   "showSeconds": false,
-  "theme": "catppuccin-latte",
+  "theme": "catppuccin-mocha",
   "collections": [
     {
       "name": "Social",
